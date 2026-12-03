@@ -25,4 +25,4 @@ Tableau · Calculated Fields · YoY Analysis · KPI Design · Maps · Dashboard 
 - `Sales_Data.xls` – Source dataset
 
 ## Author
-**Yashwin A. Poojary**
+**Yashwin A Poojary**
