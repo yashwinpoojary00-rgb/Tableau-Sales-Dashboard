@@ -6,23 +6,26 @@ year-over-year (YoY) comparisons, to support data-driven business decisions.
 ## Dashboard Preview
 ![Sales Dashboard](dashboard.png)
 
-🔗 **[View the live dashboard on Tableau Public](PASTE-YOUR-TABLEAU-PUBLIC-LINK-HERE)**
-
 ## Key Features
 - KPI cards for Sales, Profit and Quantity with sparklines
-- Year-over-Year (YoY) calculations with performance indicators
+- Year-over-Year (YoY) change indicators (2020 vs 2021)
 - Monthly sales trend by customer segment
 - State-wise sales and profit using geographical visualizations
-- Average sales and profit by state compared against the overall average
-- Region-wise sales and sales by location manager
-- Dynamic measure selection for interactive analysis
+- States above and below the U.S. sales and profit averages
+- Sales by region and location manager
+- Filters for Ship Mode, Region and Category
 
 ## Tools & Skills
 Tableau · Calculated Fields · YoY Analysis · KPI Design · Maps · Dashboard Design
 
 ## Project Files
-- `Sales_Performance_Dashboard.twbx` – Tableau packaged workbook (open with Tableau Desktop or Tableau Public)
-- `Sales_Data.xls` – Source dataset
+- `Book2.twb` – Tableau workbook
+- `Sales Data.xls` – Source dataset
+- `hexmap.xlsx` – Hexagon map data used for the state map
+
+## How to Open
+Download all three files into the same folder and open `Book2.twb` in Tableau.
+If Tableau asks for the data, point it to `Sales Data.xls` and `hexmap.xlsx`.
 
 ## Author
 **Yashwin A Poojary**
